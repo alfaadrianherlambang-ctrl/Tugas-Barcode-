@@ -427,5 +427,209 @@ margin:20px 15px;
 padding:22px;
 
 }
+/* ===================================
+   ANIMASI
+=================================== */
 
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+.hero-card{
+    animation:fadeUp .8s ease;
+}
+
+.card{
+    animation:fadeUp .9s ease;
+}
+
+/* ===================================
+   GLASS EFFECT
+=================================== */
+
+.info-box{
+
+backdrop-filter:blur(12px);
+
+border:1px solid rgba(255,255,255,.3);
+
+}
+
+/* ===================================
+   HOVER FOTO
+=================================== */
+
+.hero-card{
+
+overflow:hidden;
+
+}
+
+.hero-card img{
+
+transition:1s;
+
+}
+
+.hero-card:hover img{
+
+transform:scale(1.05);
+
+}
+
+/* ===================================
+   LIST
+=================================== */
+
+.card li{
+
+margin:12px 0;
+
+}
+
+.card li::marker{
+
+color:#43A047;
+
+}
+
+/* ===================================
+   SCROLLBAR
+=================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#dfeedd;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#43A047;
+
+border-radius:10px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#2E7D32;
+
+}
+
+/* ===================================
+   FOOTER ICON
+=================================== */
+
+footer i{
+
+margin-right:8px;
+
+}
+
+/* ===================================
+   GARIS JUDUL
+=================================== */
+
+.card h2::after{
+
+content:"";
+
+flex:1;
+
+height:3px;
+
+background:#4CAF50;
+
+margin-left:15px;
+
+border-radius:10px;
+
+opacity:.3;
+
+}
+
+/* ===================================
+   BUTTON BACK TO TOP
+=================================== */
+
+#topBtn{
+
+position:fixed;
+
+right:20px;
+
+bottom:20px;
+
+width:55px;
+
+height:55px;
+
+border:none;
+
+border-radius:50%;
+
+background:#43A047;
+
+color:white;
+
+font-size:24px;
+
+cursor:pointer;
+
+display:none;
+
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+
+transition:.3s;
+
+z-index:999;
+
+}
+
+#topBtn:hover{
+
+background:#2E7D32;
+
+transform:translateY(-5px);
+
+}
+
+/* ===================================
+   DEKORASI DAUN
+=================================== */
+
+body::after{
+
+content:"🍃";
+
+position:fixed;
+
+top:80px;
+
+right:30px;
+
+font-size:60px;
+
+opacity:.08;
+
+transform:rotate(20deg);
+
+pointer-events:none;
+
+}
 }
